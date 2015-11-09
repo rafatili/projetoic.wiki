@@ -55,6 +55,8 @@ O master ainda não estará modificado. Isso acontecerá após as modificações
 1. Uma vez que há certeza de incorporar as mudanças ao *master*, basta clicar em *merge pull request*.
 
 ##Outros links
-[Basic *git* commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
-[Vídeo 1](https://youtu.be/0fKg7e37bQE)
-[Vídeo 2](https://youtu.be/oFYyTZwMyAg)
+* [Basic *git* commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
+
+* [Vídeo 1](https://youtu.be/0fKg7e37bQE)
+
+* [Vídeo 2](https://youtu.be/oFYyTZwMyAg)
