@@ -1,10 +1,4 @@
-#Bemvindo ao wiki do projeto
-
-Este projeto visa criar um simulador de implante coclear para *Matlab*.
-
-Para participar do projeto, siga os passos abaixo. É preciso ter instalado o programa [git](https://git-scm.com/downloads).
-
-##Primeira contribuição
+#Primeira contribuição
 A primeira coisa a fazer para começar a contribuir neste projeto é *clonar* o repositório do projeto. Para fazer isso, num terminal de comandos, navegue até a pasta onde quer que o projeto seja alocado. Em seguida digite o comando:
 
     git clone https://github.com/rafatili/projetoic.git
