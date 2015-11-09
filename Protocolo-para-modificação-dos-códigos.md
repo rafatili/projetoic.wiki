@@ -1,5 +1,5 @@
 #Protocolo - Modificando os códigos
-Nesta seção você encontra um passo a passo de comandos do *git* para alterar os arquivos do projeto. Se esta é sua primeira contribuição, leia [isto](https://github.com/rafatili/projetoic/wiki/ProjetoIC#primeira-contribui%C3%A7%C3%A3o).
+Nesta seção você encontra um passo a passo de comandos do *git* para alterar os arquivos do projeto. Se esta é sua primeira contribuição, leia [isto](https://github.com/rafatili/projetoic/wiki/Primeira-contribui%C3%A7%C3%A3o).
 
 Abra um terminal de comandos *git*, e navegue até o diretório local do projeto.
 
