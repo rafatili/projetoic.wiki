@@ -20,6 +20,8 @@ Abra um terminal de comandos *git*, e navegue até o diretório local do projeto
 
     `git checkout novaramif`
 
+### Atenção! Certifique-se que o git está na ramificação criada, *novaramif*, antes de modificar os arquivos. Isso evitará possíveis erros no git.
+
 Faça as modificações no projeto normalmente.
 
 ##Publicando as alterações realizadas
