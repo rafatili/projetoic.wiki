@@ -28,16 +28,19 @@ Faça as modificações no projeto normalmente.
 1. Adicione todas as mudanças
 
     `git add -A`
+
     `git commit -m "mensagem descrevendo as mudanças realizadas"`
 
 1. Atualize a versão do tronco *master*
 
     `git checkout master`
+
     `git pull`
 
 1. Incorpore a última versão do *master* na sua ramificação.
 
 `git checkout novaramif`
+
 `git merge master`
 
 1. Se houver conflitos, a incorporação irá falhar e o *git* irá indicar as linhas conflituosas. Neste caso, resolver os conflitos e repetir os passos 1, 2 e 3. Se não, continuar para próximo passo. 
