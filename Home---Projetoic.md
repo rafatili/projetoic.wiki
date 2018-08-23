@@ -1,4 +1,4 @@
-#Bemvindo ao wiki do _projetoic_
+# Bemvindo ao wiki do _projetoic_
 
 Este projeto visa criar um simulador de implante coclear para *Matlab*.
 
